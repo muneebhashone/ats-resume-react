@@ -1,0 +1,225 @@
+{
+  "slug": "muneeb-hussain-volga",
+  "personalInfo": {
+    "name": "Muneeb Hussain",
+    "designation": "Full-Stack and AI Engineering Leader",
+    "phone": "+92-336-3380567",
+    "location": "Karachi, Pakistan (open to relocating to Islamabad)",
+    "email": "themuneebh@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/muneebhussainmodi",
+    "github": "https://github.com/muneebhashone",
+    "website": "https://themuneebh.com"
+  },
+  "profile": "Software and AI engineering leader with 7+ years of experience shipping production SaaS, AI and enterprise systems. Head of Engineering at HashOne Global, leading 12 full-stack engineers on an AI-assisted delivery workflow that cut project timelines from 6-8 months to 2-3 months. Architect and build AI products end to end in Python (FastAPI) and TypeScript (Node.js, Next.js): LLM, speech and translation pipelines on Temporal, Celery and BullMQ, multi-provider failover, Stripe billing, and AWS infrastructure with Terraform and CI/CD. One of these platforms processes about 18,000 hours of media every day. Trained 25+ engineers. Clients include South Africa's largest broadband provider and a B2B SaaS company with 20,000+ customers.",
+  "projectsHeading": "Selected AI and Backend Projects",
+  "education": [
+    {
+      "title": "Matriculation (Computer Science), Board of Secondary Education Karachi",
+      "year": "2017"
+    }
+  ],
+  "skills": [
+    {
+      "heading": "Languages",
+      "skills": [
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go (Golang)",
+        "SQL"
+      ]
+    },
+    {
+      "heading": "Frontend",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "Angular",
+        "Vue.js",
+        "React Native (Expo)",
+        "Tailwind CSS",
+        "HTML5",
+        "CSS3",
+        "TanStack Query",
+        "Zustand"
+      ]
+    },
+    {
+      "heading": "Backend",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "NestJS",
+        "FastAPI",
+        "REST APIs",
+        "GraphQL",
+        "gRPC",
+        "WebSockets",
+        "Socket.IO",
+        "WebRTC (LiveKit)",
+        "Microservices",
+        "Event-Driven Architecture"
+      ]
+    },
+    {
+      "heading": "AI / ML",
+      "skills": [
+        "OpenAI API",
+        "Anthropic Claude API",
+        "LLMs",
+        "Prompt Engineering",
+        "AI Agent Development",
+        "RAG",
+        "Vector Databases (Pinecone)",
+        "LangChain",
+        "MCP",
+        "Hugging Face",
+        "Ollama",
+        "Fine-Tuning",
+        "Speech AI (Whisper, Deepgram, ElevenLabs)",
+        "AI Workflow Automation (n8n)"
+      ]
+    },
+    {
+      "heading": "Data and Messaging",
+      "skills": [
+        "PostgreSQL",
+        "MongoDB",
+        "Redis / Valkey",
+        "AWS DynamoDB",
+        "Prisma",
+        "SQLAlchemy / Alembic",
+        "Temporal",
+        "Celery",
+        "BullMQ",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "heading": "Cloud and DevOps",
+      "skills": [
+        "AWS (EC2, S3, RDS, ECS, Secrets Manager)",
+        "Azure",
+        "GCP",
+        "Docker",
+        "Terraform",
+        "GitHub Actions",
+        "CI/CD Pipelines",
+        "Nginx",
+        "PM2",
+        "Linux (Ubuntu)"
+      ]
+    },
+    {
+      "heading": "Security and Payments",
+      "skills": [
+        "OAuth",
+        "JWT Authentication",
+        "RBAC",
+        "TOTP 2FA",
+        "Secrets Management (Infisical)",
+        "Gitleaks",
+        "Rate Limiting",
+        "Stripe",
+        "Airwallex",
+        "Twilio"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Video Dubbing Platform (Dubio)",
+      "stats": "Lead engineer, 261 of 268 backend commits",
+      "description": "SaaS that turns source videos into dubbed versions in new languages with optional lip sync and subtitles, across web, mobile and a Python backend. Handles hours-long videos where most competing tools stop at a few minutes.",
+      "features": [
+        "Built a FastAPI backend with Temporal workflows that route jobs to single- or multi-speaker pipelines: speech-to-text, LLM translation, TTS and voice cloning, audio separation, lip sync and muxing.",
+        "Built provider fallback, retries and per-job pipeline versioning so every output can be audited.",
+        "Built credit billing on Stripe and Airwallex with retry-safe top-ups and a reconciliation worker that recovers missed webhooks. Priced each workflow against a modeled cost per minute. PostgreSQL, Terraform on AWS, and about 50 pytest modules."
+      ],
+      "websiteLink": "https://dubio.ai"
+    },
+    {
+      "name": "Subtitle and Captioning Platform (Aion SRT)",
+      "stats": "~18,000 media hours processed daily",
+      "description": "Multi-tenant SaaS that transcribes, translates and exports subtitles (SRT/VTT/JSON), with automated S3 folder workflows and real-time translated captions for live broadcasts.",
+      "features": [
+        "Designed a FastAPI, Celery and Redis architecture with priority queues and stale-job recovery, integrating 14 transcription and translation providers.",
+        "Built translation quality gates with backup-provider retry; industry-leading Hebrew transcription.",
+        "Built live captioning with ASR failover, database-lease fencing so a standby takes over within 30 seconds, and Unicode captions burned into SRT broadcast streams."
+      ],
+      "websiteLink": "https://widescreenai.com"
+    },
+    {
+      "name": "Real-Time Voice Translation for Live Sports Broadcasts",
+      "stats": "Sole engineer",
+      "description": "Live speech-to-speech translation of sports commentary over WebSocket, WebRTC (LiveKit) and SRT.",
+      "features": [
+        "Node.js/TypeScript pipeline: Deepgram live ASR, then LLM translation (OpenAI, Groq, Cerebras), then streaming TTS, with per-track work queues and continuous audio encoding.",
+        "Built translation failover behind a circuit breaker, ordered output for multi-commentator rooms, and an end-to-end test harness that passed 13 of 13 workflows."
+      ],
+      "websiteLink": "https://translate.live"
+    },
+    {
+      "name": "TypeScript Backend Toolkit (Open Source)",
+      "stats": "325+ GitHub stars, 58 forks, ~3,400 npm downloads",
+      "description": "Express.js/TypeScript framework with auto-generated OpenAPI docs, plugins and a scaffolding CLI.",
+      "features": [
+        "Ships JWT auth, BullMQ queues, Socket.IO, S3 uploads, a Django-style admin panel and TypeScript SDK generation, structured so AI coding agents can extend it consistently."
+      ],
+      "githubLink": "https://github.com/muneebhashone/typescript-backend-toolkit",
+      "websiteLink": "https://tstoolkit.themuneebh.com"
+    }
+  ],
+  "experience": [
+    {
+      "userRole": "Head of Software Engineering",
+      "company": "HashOne Global",
+      "location": "On-Site",
+      "from": "Aug 2025",
+      "to": "Present",
+      "achievements": [
+        "Lead 12 full-stack engineers building AI products and SaaS. Own architecture, code review, security standards, production deployment and client decisions.",
+        "Cut delivery from 6-8 months to 2-3 months with AI-assisted design, build, test and deploy, behind specs, security guardrails and human review.",
+        "Trained the team in Cursor, Claude Code, Codex, MCP and spec-driven development so engineers ship across TypeScript, Python, Go and AI/ML. Grew the team from 10 to 12.",
+        "Set a security and delivery baseline across all repositories: Gitleaks secret scanning, Infisical secrets management, TOTP 2FA and GitHub Actions deploy pipelines.",
+        "Delivered for Automation Exchange (South Africa's largest broadband provider; chosen from 6 enterprise teams), YOOV (B2B SaaS, 20,000+ customers), JustBeMe (GDPR/CCPA-compliant AI twin) and My Med Now (healthcare).",
+        "Architected an AI voice receptionist SaaS (Twilio, Deepgram, LLM call analysis) with multi-tenant telephony, RBAC and Stripe billing."
+      ]
+    },
+    {
+      "userRole": "Senior Software Engineer",
+      "company": "Pryze",
+      "location": "On-Site",
+      "from": "Mar 2023",
+      "to": "Aug 2025",
+      "achievements": [
+        "Migrated the codebase from JavaScript to TypeScript, cutting bundle size 10x without pausing feature work.",
+        "Cut API response times from 600-800ms to about 300ms with a Redis caching layer.",
+        "Cut AWS spend 3x by right-sizing; swapped RabbitMQ for BullMQ on existing Redis.",
+        "Made app loading about 10x faster with a server-side asset optimization module.",
+        "Shipped ~10 modules: partner integrations, payments, app distribution, admin portal."
+      ]
+    },
+    {
+      "userRole": "Software Engineer / Team Lead",
+      "company": "HashOne Global",
+      "location": "On-Site",
+      "from": "Mar 2021",
+      "to": "Feb 2023",
+      "achievements": [
+        "Became the company's first JavaScript framework engineer, delivering its first Angular project solo and opening up MERN work.",
+        "Built and led the MERN practice from 2 to 7 engineers in 18 months, shipping 2-3 full-stack projects (React, Node.js, AWS, Docker) every 2-3 months."
+      ]
+    },
+    {
+      "userRole": "Freelance Software Engineer",
+      "company": "Self-Employed",
+      "location": "Remote",
+      "from": "Jul 2019",
+      "to": "Mar 2021",
+      "achievements": [
+        "Built MERN web apps and REST/GraphQL APIs for international clients."
+      ]
+    }
+  ]
+}

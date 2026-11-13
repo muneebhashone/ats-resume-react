@@ -13,8 +13,11 @@ import type { ResumeData } from "../types/resume";
 const timesNewRomanUrl = new URL("../times-new-roman.ttf", import.meta.url);
 const timesNewRomanBoldUrl = new URL("../times-new-roman-bold.ttf", import.meta.url);
 const isFileProtocol = timesNewRomanUrl.protocol === "file:";
-const timesNewRoman = isFileProtocol ? timesNewRomanUrl.pathname : timesNewRomanUrl.href;
-const timesNewRomanBold = isFileProtocol ? timesNewRomanBoldUrl.pathname : timesNewRomanBoldUrl.href;
+// On Windows, file URL pathnames look like "/C:/..."; strip the leading slash.
+const toFilePath = (url: URL) =>
+  decodeURIComponent(url.pathname).replace(/^\/([A-Za-z]:)/, "$1");
+const timesNewRoman = isFileProtocol ? toFilePath(timesNewRomanUrl) : timesNewRomanUrl.href;
+const timesNewRomanBold = isFileProtocol ? toFilePath(timesNewRomanBoldUrl) : timesNewRomanBoldUrl.href;
 
 Font.register({
   family: "TimesNewRoman",
@@ -178,8 +181,13 @@ export const Project = ({
 }) => {
   return (
     <View style={{ marginVertical: "4px" }}>
-      <View style={{ flexDirection: "row", gap: "8px", alignItems: "center" }}>
+      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
         <Text style={styles.textBold}>{name}</Text>
+        {websiteLink && !githubLink && (
+          <Text style={styles.text}>
+            <Link href={websiteLink}>{websiteLink.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}</Link>
+          </Text>
+        )}
         {stats && <Text style={styles.text}>({stats})</Text>}
       </View>
       <Text style={styles.text}>{description}</Text>
@@ -192,7 +200,7 @@ export const Project = ({
           );
         })}
       </View>
-      {(githubLink || websiteLink) && (
+      {githubLink && (
         <View style={{ flexDirection: "row", gap: "8px", marginTop: "5px" }}>
           {githubLink && (
             <Text style={styles.text}>
