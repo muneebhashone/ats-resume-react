@@ -1,0 +1,189 @@
+{
+  "slug": "muneeb-hussain-must",
+  "personalInfo": {
+    "name": "Muneeb Hussain",
+    "designation": "AI-Native Senior Software Engineer",
+    "phone": "+92-336-3380567",
+    "location": "Karachi, Pakistan (Remote)",
+    "email": "themuneebh@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/muneebhussainmodi",
+    "github": "https://github.com/muneebhashone",
+    "website": "https://themuneebh.com"
+  },
+  "profile": "Self-taught software engineer with 7+ years of shipping production software and no CS degree. I started on WordPress and learned every stack since then by shipping in it. Over the last two years I dropped hand-writing code as my default and rebuilt how I work around AI agents (Claude Code, Codex, Cursor, MCP). I write the spec, agents write most of the code, and I own the review, the tests and the failures. As Head of Engineering at HashOne I moved a 12-engineer team onto that workflow: delivery went from 6-8 months to 2-3, on about $50 of AI tooling per engineer per month, and I trained 25+ engineers in it. I still write code every day: I was lead engineer on an AI dubbing platform (261 of 268 backend commits), and I build agent-first CLIs and an open-source TypeScript toolkit (325+ stars). I am looking for a senior IC role where I am measured openly on what I ship.",
+  "projectsHeading": "Work Evidence (AI-Built, In Production or Open Source)",
+  "education": [
+    {
+      "title": "Matriculation (Computer Science), Board of Secondary Education Karachi (self-taught since)",
+      "year": "2017"
+    }
+  ],
+  "skills": [
+    {
+      "heading": "AI-Assisted Development",
+      "skills": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "MCP servers",
+        "Agent skills",
+        "Spec-driven development",
+        "Multi-agent orchestration",
+        "Human-in-the-loop code review"
+      ]
+    },
+    {
+      "heading": "Prompt Engineering and LLMs",
+      "skills": [
+        "Prompt engineering",
+        "LLM evaluation",
+        "Quality gates and fallbacks",
+        "RAG",
+        "Vector databases (Pinecone)",
+        "OpenAI and Anthropic APIs",
+        "LangChain",
+        "Ollama",
+        "Speech AI (Whisper, Deepgram, ElevenLabs)"
+      ]
+    },
+    {
+      "heading": "Testing and Quality",
+      "skills": [
+        "pytest",
+        "End-to-end test harnesses",
+        "Integration testing",
+        "CI/CD (GitHub Actions)",
+        "Gitleaks secret scanning",
+        "Code review standards"
+      ]
+    },
+    {
+      "heading": "Languages",
+      "skills": ["TypeScript", "JavaScript", "Python", "Go", "SQL"]
+    },
+    {
+      "heading": "Backend and Data",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "NestJS",
+        "FastAPI",
+        "REST",
+        "GraphQL",
+        "WebSockets",
+        "WebRTC (LiveKit)",
+        "Temporal",
+        "Celery",
+        "BullMQ",
+        "PostgreSQL",
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "heading": "Frontend and Cloud",
+      "skills": [
+        "React",
+        "Next.js",
+        "Angular",
+        "React Native (Expo)",
+        "AWS",
+        "GCP",
+        "Azure",
+        "Docker",
+        "Terraform"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Video Dubbing Platform (Dubio)",
+      "stats": "Lead engineer, 261 of 268 backend commits",
+      "description": "SaaS that dubs hours-long videos into new languages with optional lip sync and subtitles. Most competing tools stop at a few minutes.",
+      "features": [
+        "Built a FastAPI backend with Temporal workflows for speech-to-text, LLM translation, TTS and voice cloning, audio separation, lip sync and muxing.",
+        "Built provider fallback, retries and per-job pipeline versioning so every output can be traced back to the pipeline that produced it.",
+        "Built credit billing on Stripe and Airwallex with retry-safe top-ups and a reconciliation worker for missed webhooks. Covered by about 50 pytest modules."
+      ],
+      "websiteLink": "https://dubio.ai"
+    },
+    {
+      "name": "Real-Time Voice Translation for Live Sports (translate.live)",
+      "stats": "Sole engineer",
+      "description": "Live speech-to-speech translation of sports commentary over WebSocket, WebRTC (LiveKit) and SRT.",
+      "features": [
+        "Built the pipeline in Node.js/TypeScript: Deepgram live ASR, then LLM translation (OpenAI, Groq, Cerebras), then streaming TTS.",
+        "Put translation failover behind a circuit breaker and wrote an end-to-end test harness that passes 13 of 13 workflows."
+      ],
+      "websiteLink": "https://translate.live"
+    },
+    {
+      "name": "Agent-First Research CLIs (Open Source)",
+      "description": "Command-line tools that AI agents call to research the live web and get back structured JSON.",
+      "features": [
+        "gh-research ranks GitHub Issues and Discussions as machine-readable output. x-search-tool, reddit-search and hn give agents search across X, Reddit and Hacker News.",
+        "I use them inside my own Claude Code and Codex workflows every day."
+      ],
+      "githubLink": "https://github.com/muneebhashone"
+    },
+    {
+      "name": "TypeScript Backend Toolkit (Open Source)",
+      "stats": "325+ GitHub stars, 58 forks, ~3,400 npm downloads",
+      "description": "Express.js/TypeScript framework with auto-generated OpenAPI docs, a plugin system and a scaffolding CLI.",
+      "features": [
+        "Ships JWT auth, BullMQ queues, Socket.IO, an admin panel and SDK generation. Its conventions are strict so AI coding agents can extend it consistently."
+      ],
+      "githubLink": "https://github.com/muneebhashone/typescript-backend-toolkit",
+      "websiteLink": "https://tstoolkit.themuneebh.com"
+    }
+  ],
+  "experience": [
+    {
+      "userRole": "Head of Software Engineering",
+      "company": "HashOne Global",
+      "location": "On-Site",
+      "from": "Aug 2025",
+      "to": "Present",
+      "achievements": [
+        "Made AI the main way the team works. Agents now run through design, build, test and deploy, with specs, security guardrails and human review. Delivery went from 6-8 months to 2-3, on about $50 of AI tooling per engineer per month.",
+        "Trained 25+ engineers in Claude Code, Codex, Cursor, MCP, agent skills and spec-driven development. Removed the stack silos, so any engineer can now ship in TypeScript, Python, Go or AI/ML.",
+        "Still hands-on in the code. I own architecture, code review and production deployment, and I wrote much of the code for the AI platforms listed under Work Evidence.",
+        "Set a security and delivery baseline across every repository: Gitleaks secret scanning, Infisical secrets management, TOTP 2FA and GitHub Actions deploy pipelines.",
+        "Shipped for real users: Automation Exchange (South Africa's largest broadband provider, chosen over 6 enterprise teams), YOOV (20,000+ customers) and Aion SRT (about 18,000 media hours processed per day)."
+      ]
+    },
+    {
+      "userRole": "Senior Software Engineer",
+      "company": "Pryze",
+      "location": "On-Site",
+      "from": "Mar 2023",
+      "to": "Aug 2025",
+      "achievements": [
+        "Migrated the codebase from JavaScript to TypeScript without pausing feature work, and cut bundle size 10x.",
+        "Brought API response times down from 600-800ms to about 300ms with a Redis caching layer, and cut AWS spend 3x by right-sizing.",
+        "Shipped about 10 modules, including partner integrations, payments, app distribution and an admin portal."
+      ]
+    },
+    {
+      "userRole": "Software Engineer / Team Lead",
+      "company": "HashOne Global",
+      "location": "On-Site",
+      "from": "Mar 2021",
+      "to": "Feb 2023",
+      "achievements": [
+        "Joined as a WordPress developer. Became the company's first JavaScript framework engineer by delivering its first Angular project solo, in a stack I had never shipped before.",
+        "Built the MERN practice from 2 to 7 engineers in 18 months, retraining web developers into full-stack engineers."
+      ]
+    },
+    {
+      "userRole": "Freelance Software Engineer",
+      "company": "Self-Employed",
+      "location": "Remote",
+      "from": "Jul 2019",
+      "to": "Mar 2021",
+      "achievements": [
+        "Built MERN web apps and REST/GraphQL APIs for international clients."
+      ]
+    }
+  ]
+}
